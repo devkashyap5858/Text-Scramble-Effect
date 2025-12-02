@@ -1,0 +1,24 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+body{
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+p{
+  font-size: 3rem;
+  font-family: 'Times New Roman', Times, serif;
+  color: rgb(164, 244, 44);
+  text-shadow: 0px 0px 50px white;
+}
